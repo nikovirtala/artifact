@@ -1,0 +1,16 @@
+envelope: ledger/v1
+kind: issue
+schema: issue/v1
+id: 01M8M1SSC1VP88YCVXT3H6TBRK
+subject: sdzk0h56
+type: labeled
+at: 2026-11-29T16:21:52Z
+actor:
+  kind: agent
+  name: claude-code
+  email: null
+  agent: claude-code
+  on_behalf_of: noreply@anthropic.com
+data:
+  set:
+    - type:task
