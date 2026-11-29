@@ -1,5 +1,20 @@
 # AGENTS.md
 
+Architecture decisions in this repository are managed by adr: if your agent doesn't load skills, read .claude/skills/adr/SKILL.md before changing architecture, and follow it. The decisions made before adr, `0001` to `0077`, stay in [docs/decisions](docs/decisions/) as they are; cite them by file, and record a new decision, or one that changes an old one, with adr.
+
+Issues in this repository are tracked with issues: if your agent doesn't load skills, read .claude/skills/issues/SKILL.md before starting, continuing or finishing work, and follow it.
+
+## Generic skills
+
+These skills are read where they live, in [nikovirtala/skills](https://github.com/nikovirtala/skills), not copied here. Read the skill's `SKILL.md` before the work it covers, and follow it.
+
+| Skill | Path in nikovirtala/skills | Use when |
+| --- | --- | --- |
+| design-docs | `design-docs/SKILL.md` | Designing a change: a problem whose solution isn't obvious |
+| plan-work | `plan-work/SKILL.md` | Turning a design into phases and tasks, recorded as issues |
+| documentation | `documentation/SKILL.md` | Writing or reviewing pages under `docs/` |
+| coding-agent-feature-prompts | `coding-agent-feature-prompts/SKILL.md` | Choosing the next feature and writing the prompt for a coding agent |
+
 ## Build, test and lint
 
 These are the single source of commands; there is no Makefile or justfile.
