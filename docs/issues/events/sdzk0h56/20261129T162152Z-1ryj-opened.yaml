@@ -1,0 +1,17 @@
+envelope: ledger/v1
+kind: issue
+schema: issue/v1
+id: 01M8M1SSC0GYKAT3ND884F1RYJ
+subject: sdzk0h56
+type: opened
+at: 2026-11-29T16:21:52Z
+actor:
+  kind: agent
+  name: claude-code
+  email: null
+  agent: claude-code
+  on_behalf_of: noreply@anthropic.com
+data:
+  title: Import the hand-written decisions into adr
+  template: task
+  template_version: 1
