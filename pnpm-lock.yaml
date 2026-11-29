@@ -188,6 +188,12 @@ importers:
       '@biomejs/biome':
         specifier: 2.5.15
         version: 2.5.15
+      '@nikovirtala/adr':
+        specifier: 0.10.0
+        version: 0.10.0(fast-check@4.10.2)(zod@4.6.7)
+      '@nikovirtala/issues':
+        specifier: 0.10.0
+        version: 0.10.0(fast-check@4.10.2)(zod@4.6.7)
       '@types/node':
         specifier: ^24.19.2
         version: 24.19.2
@@ -601,6 +607,35 @@ packages:
       zod: ^3.25 || ^4.0
     peerDependenciesMeta:
       '@cfworker/json-schema':
+        optional: true
+
+  '@modelcontextprotocol/sdk@1.32.2':
+    resolution: {integrity: sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@cfworker/json-schema': ^4.1.1
+      zod: ^3.25 || ^4.0
+    peerDependenciesMeta:
+      '@cfworker/json-schema':
+        optional: true
+
+  '@nikovirtala/adr@0.10.0':
+    resolution: {integrity: sha512-jTB1phnHWzbmtOSZPA+5tuE4qMccD6ouAxUsOvjmE8lvaZrWCmhbeN+1Jt9P9BbyBn1ErEB5drzuyONjwJK7Bw==}
+    engines: {node: '>=24'}
+    hasBin: true
+
+  '@nikovirtala/issues@0.10.0':
+    resolution: {integrity: sha512-LsqLNYHy1CGYlfYSymCGaAreRDrBzJEgNKXlGOsjXFipgIM1eDZSTSX/+x188UZKZdLBonXd5o17kQhz/OYhgQ==}
+    engines: {node: '>=24'}
+    hasBin: true
+
+  '@nikovirtala/ledger@0.19.0':
+    resolution: {integrity: sha512-U+CZzllL+GtMEQlDL7vflc4PiB205yABrVTk5UZnRmfFimWKg6QyC5SWv4r31JS8gjX0QFfJQkN79ZKi8uc0XA==}
+    engines: {node: '>=24'}
+    peerDependencies:
+      fast-check: ^4.0.0
+    peerDependenciesMeta:
+      fast-check:
         optional: true
 
   '@smithy/core@3.36.0':
@@ -1105,6 +1140,10 @@ packages:
     resolution: {integrity: sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==}
     engines: {node: '>= 0.4'}
 
+  smol-toml@1.9.1:
+    resolution: {integrity: sha512-j7WyPdf0CJoutMzMoPLF/bVXHtKZIT9Rb4eGeEbWw8X2t5oirjPgpL+OpaENZrILYaXqYwnVH+qgUwVbl+pUJQ==}
+    engines: {node: '>= 18'}
+
   statuses@2.0.2:
     resolution: {integrity: sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw==}
     engines: {node: '>= 0.8'}
@@ -1143,6 +1182,11 @@ packages:
 
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
+
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
 
   zod-to-json-schema@3.25.2:
     resolution: {integrity: sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA==}
@@ -1518,6 +1562,60 @@ snapshots:
       zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
+
+  '@modelcontextprotocol/sdk@1.32.2(zod@4.6.7)':
+    dependencies:
+      '@hono/node-server': 2.1.5(hono@4.13.13)
+      ajv: 8.20.0
+      ajv-formats: 3.0.1
+      content-type: 1.0.5
+      cors: 2.8.6
+      cross-spawn: 7.0.6
+      eventsource: 3.0.7
+      eventsource-parser: 3.1.1
+      express: 5.3.0
+      express-rate-limit: 8.7.1(express@5.3.0)
+      hono: 4.13.13
+      jose: 6.2.12
+      json-schema-typed: 8.0.2
+      pkce-challenge: 5.0.1
+      raw-body: 3.0.2
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
+    transitivePeerDependencies:
+      - supports-color
+
+  '@nikovirtala/adr@0.10.0(fast-check@4.10.2)(zod@4.6.7)':
+    dependencies:
+      '@nikovirtala/ledger': 0.19.0(fast-check@4.10.2)(zod@4.6.7)
+    transitivePeerDependencies:
+      - '@cfworker/json-schema'
+      - fast-check
+      - supports-color
+      - zod
+
+  '@nikovirtala/issues@0.10.0(fast-check@4.10.2)(zod@4.6.7)':
+    dependencies:
+      '@nikovirtala/adr': 0.10.0(fast-check@4.10.2)(zod@4.6.7)
+      '@nikovirtala/ledger': 0.19.0(fast-check@4.10.2)(zod@4.6.7)
+    transitivePeerDependencies:
+      - '@cfworker/json-schema'
+      - fast-check
+      - supports-color
+      - zod
+
+  '@nikovirtala/ledger@0.19.0(fast-check@4.10.2)(zod@4.6.7)':
+    dependencies:
+      '@modelcontextprotocol/sdk': 1.32.2(zod@4.6.7)
+      ajv: 8.20.0
+      smol-toml: 1.9.1
+      yaml: 2.9.1
+    optionalDependencies:
+      fast-check: 4.10.2
+    transitivePeerDependencies:
+      - '@cfworker/json-schema'
+      - supports-color
+      - zod
 
   '@smithy/core@3.36.0':
     dependencies:
@@ -2011,6 +2109,8 @@ snapshots:
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
 
+  smol-toml@1.9.1: {}
+
   statuses@2.0.2: {}
 
   toidentifier@1.0.1: {}
@@ -2057,6 +2157,8 @@ snapshots:
       isexe: 2.0.0
 
   wrappy@1.0.2: {}
+
+  yaml@2.9.1: {}
 
   zod-to-json-schema@3.25.2(zod@4.6.7):
     dependencies:
