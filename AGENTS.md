@@ -39,7 +39,7 @@ These are the single source of commands; there is no Makefile or justfile.
 Linear history is required.
 
 - Before starting work and again before merging, run `git fetch` and rebase your branch onto `origin/main`.
-- After rebasing, verify every commit: `git rebase --exec "<test command>" origin/main`.
+- CI checks the tip of each push, not each commit, so don't rerun the tests per commit after a rebase. Run `pnpm check` once on the rebased branch before pushing.
 - Merge only via fast-forward or GitHub's "Rebase and merge", so `main` gets the reviewed commits as they are; no merge commits, no squash merges.
 - Never force-push `main`. On your own branches, use `git push --force-with-lease`, never `--force`.
 - Undo changes on `main` with `git revert`, never by rewriting history.
@@ -47,7 +47,6 @@ Linear history is required.
 ## Commits
 
 - Each commit is atomic: one logical change, self-contained.
-- Each commit builds and passes tests on its own, so `git bisect` works at every point in history.
 - To amend an earlier commit on your branch, use `git commit --fixup=<sha>` rather than piling on "address review" commits.
 - Squash fixups before merging: `git rebase -i --autosquash origin/main`. `fixup!` and `squash!` commits must **never** reach `main`.
 
@@ -73,7 +72,7 @@ Follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.
 - Keep the PR description up to date as the work changes: what the change does, why, what's still left, and how it was tested.
 - Mark the PR **ready for review** (remove draft status) only when all of these are true:
   - the work is complete, with nothing left to do;
-  - the branch is rebased onto the latest `origin/main`, and every commit passes `git rebase --exec "<test command>" origin/main`;
+  - the branch is rebased onto the latest `origin/main`;
   - all `fixup!`/`squash!` commits are squashed;
   - CI is green;
   - the PR description is final.
