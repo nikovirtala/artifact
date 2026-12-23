@@ -29,18 +29,18 @@ git checkout feat/m9-construct-control-plane
 # or a pull request: git fetch origin pull/<n>/head:pr-<n> && git checkout pr-<n>
 ```
 
-## (b) Install the pinned toolchain (Node 24.22.0, pnpm 12.14.0)
+## (b) Install the pinned toolchain (Node 24.24.0, pnpm 12.30.1)
 
 ```sh
 cd /tmp
 ARCH=$(uname -m | sed 's/x86_64/x64/;s/aarch64/arm64/')
-curl -fsSLO "https://nodejs.org/dist/v24.22.0/node-v24.22.0-linux-$ARCH.tar.xz"
-curl -fsSLO "https://nodejs.org/dist/v24.22.0/SHASUMS256.txt"
-grep " node-v24.22.0-linux-$ARCH.tar.xz\$" SHASUMS256.txt | sha256sum -c -
-tar -xJf "node-v24.22.0-linux-$ARCH.tar.xz" -C /tmp
-export PATH="/tmp/node-v24.22.0-linux-$ARCH/bin:/tmp/npm-global/bin:$PATH"
+curl -fsSLO "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-$ARCH.tar.xz"
+curl -fsSLO "https://nodejs.org/dist/v24.24.0/SHASUMS256.txt"
+grep " node-v24.24.0-linux-$ARCH.tar.xz\$" SHASUMS256.txt | sha256sum -c -
+tar -xJf "node-v24.24.0-linux-$ARCH.tar.xz" -C /tmp
+export PATH="/tmp/node-v24.24.0-linux-$ARCH/bin:/tmp/npm-global/bin:$PATH"
 npm config set prefix /tmp/npm-global
-npm install -g pnpm@12.14.0
+npm install -g pnpm@12.30.1
 pnpm config set store-dir /tmp/pnpm-store
 node --version && pnpm --version
 cd "$REPO" && pnpm install --frozen-lockfile && pnpm build

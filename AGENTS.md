@@ -19,7 +19,7 @@ These skills are read where they live, in [nikovirtala/skills](https://github.co
 
 These are the single source of commands; there is no Makefile or justfile.
 
-- Prerequisites: Node 24 (pinned in `mise.toml`, and `actions/setup-node` node 24 in CI) and pnpm from the `packageManager` field (`pnpm@12.14.0`, via corepack).
+- Prerequisites: Node 24 (pinned in `mise.toml`, and `actions/setup-node` node 24 in CI) and pnpm from the `packageManager` field (`pnpm@12.30.1`, via corepack).
 - `pnpm install` - install dependencies.
 - `pnpm check` - the full gate: `tsc` typecheck + `biome` lint + `pnpm bundle` + `node:test` + `pnpm --filter aws check` + `pnpm --filter artifact-personal check`.
 - `pnpm test` - run the `node:test` suite (`node --test "test/**/*.test.ts"`).

@@ -4,7 +4,7 @@ Thanks for your interest in improving `@nikovirtala/artifact`. This guide covers
 
 ## Prerequisites
 
-- Node 24. The repo pins the toolchain in [`mise.toml`](mise.toml) (Node 24, pnpm 12.14.0). You can use [mise](https://mise.jdx.dev/) to match it, or install Node 24 yourself.
+- Node 24. The repo pins the toolchain in [`mise.toml`](mise.toml) (Node 24, pnpm 12.30.1). You can use [mise](https://mise.jdx.dev/) to match it, or install Node 24 yourself.
 - pnpm. The version is declared in `package.json` under `packageManager`, so Corepack can provide it (`corepack pnpm ...`); you do not need a separate global install.
 
 ## Set up
