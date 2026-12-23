@@ -1,15 +1,15 @@
 {
   "claude.hook.before-edit": {
-    "hash": "81da852d8259633530a11693c70c82197f3188fb627cdf5927a130a99724d5be"
+    "hash": "872a1466e76691fa38b2cefc82e8e920835ae320788f6651fba11b09b34284aa"
   },
   "claude.hook.session-start": {
-    "hash": "9e55df920bc39fb1c4a47a3e9e5037b556046a6e79b4a5ae1db90322d6170d05"
+    "hash": "d15e4521f4aee47f8b870233543cd5cb9b9272d5ac0822cc86034e085ccd0d96"
   },
   "claude.mcp.adr": {
-    "hash": "3a63f3ec8a90b8320a5049a73c815df12715c1c2bbf445e8d8c453f9a8b250b6"
+    "hash": "cfbed73a16c6cf1b995e6c461ab5a70f98075be033850eb87173b845b1845483"
   },
   "claude.mcp.issues": {
-    "hash": "3abf6f957f043467efa60af93df04de94727395527b07eb0cb22a0820d0c2bc3"
+    "hash": "d9ffa514f7007823c386f7d64e8e6669348b6e46bdb7c7fce0d38f92209574ab"
   },
   "claude.settings": {
     "hash": "c18674f3ade342c72c2087db25e1863989e74d1f994de5049f71d685976bbb16"
@@ -21,7 +21,7 @@
     "hash": "968ae66a0c88d387eb9ebdd4752db654558f132999dd7e878d7ab8701ea57155"
   },
   "kiro.hook.before-edit": {
-    "hash": "284df8e5425ac1a1874d184c0feddc2b95be164e6e7126ce874a35553c6388a1"
+    "hash": "68dac9e43061b0690a080c4d190cc23e49274e7e505ec41208ee210a46f93d37"
   },
   "kiro.hook.before-edit.def": {
     "hash": "08dd5a67b8a42633cd1d800fab4b9ef1c7430554ae0bf61dd57a1333fd2c84ec"
@@ -33,15 +33,15 @@
     "hash": "a8fc30b1a3bfb97d25ea47fbc3f65cbf8094572b46cde9e9e3ea245c93cbf798"
   },
   "kiro.hook.session-start": {
-    "hash": "c6a1c474bca4a4f6d16195022b19ef00ea8321872fd57d58120444ff17d4bce8"
+    "hash": "11915445aac21306a5b3265ae3fd54104c332347d4c5f04044c5a53c04a95d70"
   },
   "kiro.hook.session-start.def": {
     "hash": "4bfa9febbc9b8c7e7c46253f5d750fe4d56afd07091b0b4d00b4472cf13f652d"
   },
   "kiro.mcp.adr": {
-    "hash": "c13862328c75e5e973bd673100272bb7affeabe495b03c5f0f556dd186a97046"
+    "hash": "4f198b7ec738ceb1f5eaf1e1087060c4912df3f00f8cb14c04a30547549bd30d"
   },
   "kiro.mcp.issues": {
-    "hash": "395083019468a9a59900506f2904b1b45ef9d8465f2489b6e0031e6a403f1a6e"
+    "hash": "72d629bbea1a140cc5a149eaefc2b6458851088928348738c407f7aeeb14f66d"
   }
 }
