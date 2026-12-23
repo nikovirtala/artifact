@@ -73,7 +73,7 @@
     "constructs": "10.8.1",
     "esbuild": "0.28.2",
     "fast-check": "4.11.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@aws-sdk/client-secrets-manager": "^3.0.0",
