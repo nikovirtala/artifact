@@ -5,8 +5,7 @@
 import type { ArtifactService, PruneResult, SweepResult } from "../../core/artifact-service.ts";
 
 export type SweepEvent =
-  | { task: "sweep" }
-  | { task: "prune"; keepLast?: number; olderThanMs?: number };
+  { task: "sweep" } | { task: "prune"; keepLast?: number; olderThanMs?: number };
 
 const invalid = () => new Error("artifact sweep: invalid event");
 

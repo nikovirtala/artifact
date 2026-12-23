@@ -51,8 +51,7 @@ export interface PointerStore {
 
 /** `published` after the pointer moves (publish or rollback); `deleted` after a delete. */
 export type ArtifactEvent =
-  | { type: "published"; id: string; version: number }
-  | { type: "deleted"; id: string };
+  { type: "published"; id: string; version: number } | { type: "deleted"; id: string };
 
 export interface Notifier {
   notify(event: ArtifactEvent): Promise<void>;
