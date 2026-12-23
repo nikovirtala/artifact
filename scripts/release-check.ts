@@ -166,8 +166,7 @@ export interface History {
 }
 
 export type NextRelease =
-  | { base: string; bump: Bump; version: string }
-  | { base: string; reason: string };
+  { base: string; bump: Bump; version: string } | { base: string; reason: string };
 
 /** The next version from the latest release tag and the commits since; throws without a tag. */
 export function nextRelease({ tag, messages }: History): NextRelease {
